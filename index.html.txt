@@ -1,0 +1,16 @@
+index.html
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floralamer | Luxury Flower Delivery Dubai, Abu Dhabi, Sharjah</title>
+    <meta name="description" content="Experience the finest luxury flower delivery in Dubai. Floralamer offers exquisite bouquets, exotic orchids, and eternal flowers for every occasion. Same-day delivery available.">
+    <title>Floralamer | Best Flower Delivery Dubai & Luxury Bouquets UAE</title>
+    <meta name="description" content="Floralamer offers the best flower delivery in Dubai. Discover luxury bouquets in UAE, premium exotic orchids, and elegant eternal flowers. Same-day delivery across Dubai, Abu Dhabi, and Sharjah.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">

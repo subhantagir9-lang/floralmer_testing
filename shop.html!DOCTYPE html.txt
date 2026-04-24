@@ -1,0 +1,151 @@
+shop.html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Floralamer Luxury Flower Delivery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">FLORALAMER</a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" style="color: var(--champagne-gold);">Shop</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="index.html#delivery">Delivery</a></li>
+                    <li><a href="index.html#events">Corporate & Events</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#" class="cart-btn"><i class="fas fa-shopping-bag"></i> <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+    <main class="page-content">
+        <section class="page-header">
+            <div class="container text-center">
+                <h1>Shop the Collection</h1>
+                <p>Discover our meticulously curated floral designs</p>
+            </div>
+        </section>
+        <section class="shop-categories container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-target="occasions">By Occasion</button>
+                <button class="tab-btn" data-target="types">By Flower Type</button>
+            </div>
+            <div id="occasions" class="category-content active">
+                <div class="section-title">
+                    <h2>Occasions</h2>
+                    <div class="title-accent"></div>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1596431961445-568eb512c1b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Anniversary">
+                        </div>
+                        <div class="product-info">
+                            <h3>Anniversary Romance</h3>
+                            <p class="price">AED 950</p>
+                            <button class="btn btn-outline">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Congratulations">
+                        </div>
+                        <div class="product-info">
+                            <h3>Congratulations Bouquet</h3>
+                            <p class="price">AED 600</p>
+                            <button class="btn btn-outline">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="types" class="category-content" style="display: none;">
+                <div class="section-title">
+                    <h2>Flower Types</h2>
+                    <div class="title-accent"></div>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Premium Roses">
+                        </div>
+                        <div class="product-info">
+                            <h3>Premium Red Roses</h3>
+                            <p class="price">From AED 500</p>
+                            <button class="btn btn-outline">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1565011523534-747a8601f10a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Exotic Orchids">
+                        </div>
+                        <div class="product-info">
+                            <h3>Exotic Phalaenopsis</h3>
+                            <p class="price">From AED 1,200</p>
+                            <button class="btn btn-outline">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1610476481617-66a7b3db2077?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Eternal Flowers">
+                        </div>
+                        <div class="product-info">
+                            <h3>Eternal Lavender Whisper</h3>
+                            <p class="price">From AED 650</p>
+                            <button class="btn btn-outline">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>FLORALAMER</h3>
+                <p>The UAE's Premier Boutique for Exquisite Floral Design.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+                <div class="payment-logos">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Pay_logo.svg" alt="Apple Pay" class="pay-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" class="pay-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" class="pay-logo">
+                    <span class="tabby-logo" style="font-family: Arial, sans-serif; font-weight: 900; font-size: 1.2rem; color: #33FFCC; letter-spacing: -1px; text-transform: lowercase;">tabby</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Floralamer. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <a href="https://wa.me/placeholder" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+script.jsdocument.addEventListener('DOMContentLoaded', () => {
+    // Smooth Scrolling for Nav Links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+    // Navbar transparency change on scroll
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.style.padding = '10px 0';
+            navbar.style.background = 'rgba(4, 57, 39, 0.98)';
+        } else {
+            navbar.style.padding = '20px 0';
+            navbar.style.background = 'rgba(4, 57, 39, 0.95)';
+        }
+    });
+    // Add to Cart Logic (Mock)
+    const cartBtn = document.querySelector('.cart-btn');
+    const cartCount = document.querySelector('.cart-count');
+    let count = 0;
+    document.querySelectorAll('.btn-outline').forEach(btn => {
+        btn.addEventListener('click', () => {
+            count++;
+            cartCount.textContent = count;
+            btn.textContent = 'Added to Bag';
+            btn.style.background = '#D4AF37';
+            btn.style.color = '#043927';
+            
+            setTimeout(() => {
+                btn.textContent = 'Add to Bag';
+                btn.style.background = 'transparent';
+                btn.style.color = '#043927';
+            }, 2000);
+        });
+    });
+    // Delivery Calendar Initialization
+    const calendarInput = document.getElementById('delivery-calendar');
+    const today = new Date().toISOString().split('T')[0];
+    calendarInput.setAttribute('min', today);
+    // Simple reveal animation on scroll
+    const observerOptions = {
+        threshold: 0.1
+    };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('reveal-active');
+            }
+        });
+    }, observerOptions);
+    document.querySelectorAll('.product-card, .delivery-text, .delivery-cta-box').forEach(el => {
+        el.classList.add('reveal');
+        observer.observe(el);
+    });
+    // Tab switching for shop page
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    if(tabBtns.length > 0) {
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.category-content').forEach(c => {
+                    c.style.display = 'none';
+                    c.style.animation = 'none';
+                });
+                
+                btn.classList.add('active');
+                const target = document.getElementById(btn.dataset.target);
+                target.style.display = 'block';
+                // Simple fade in
+                target.style.opacity = '0';
+                setTimeout(() => {
+                    target.style.transition = 'opacity 0.5s ease';
+                    target.style.opacity = '1';
+                }, 10);
+            });
+        });
+    }
+    // Gift note character counter
+    const giftNote = document.querySelector('.gift-note');
+    if(giftNote) {
+        const counter = document.createElement('div');
+        counter.className = 'char-counter';
+        counter.style.textAlign = 'right';
+        counter.style.fontSize = '0.8rem';
+        counter.style.color = 'rgba(255, 255, 255, 0.7)';
+        counter.style.marginTop = '-15px';
+        counter.style.marginBottom = '15px';
+        counter.textContent = '0 / 200';
+        giftNote.parentNode.insertBefore(counter, giftNote.nextSibling);
+        giftNote.addEventListener('input', () => {
+            const length = giftNote.value.length;
+            if(length > 200) {
+                giftNote.value = giftNote.value.substring(0, 200);
+            }
+            counter.textContent = `${Math.min(giftNote.value.length, 200)} / 200`;
+            counter.style.color = giftNote.value.length >= 200 ? '#D4AF37' : 'rgba(255, 255, 255, 0.7)';
+        });
+    }
+});
